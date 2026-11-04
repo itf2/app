@@ -1,3 +1,4 @@
+
 # 🚀 AMV-292004 App
 
 <p align="center">
@@ -24,16 +25,16 @@ The goal is to bring this project to both **PC and Android**, continuously impro
 
 ## 📅 Project History
 
-* 💡 **November 2, 2017** — The original idea was conceived.
-* 💻 **2018** — Development officially began.
-* 🚀 **Version 1.5.4** — Current version.
-* 🔧 **2026** — Development continues.
+- 💡 **November 2, 2017** — The original idea was conceived.
+- 💻 **2018** — Development officially began.
+- 🚀 **Version 1.5.4** — Current version.
+- 🔧 **2026** — Development continues.
 
 ## 💻 Target Platforms
 
-| Platform   | Status         |
-| :--------- | :------------- |
-| 🖥️ PC     | In development |
+| Platform | Status |
+| :--- | :--- |
+| 🖥️ PC | In development |
 | 📱 Android | In development |
 
 ## 🛠️ Development Status
@@ -48,11 +49,21 @@ More details, features, and technical information will be published as developme
 
 ## 🔮 Future Plans
 
-* [ ] Continue application development.
-* [ ] Improve existing features and functionality.
-* [ ] Develop the PC version.
-* [ ] Develop the Android version.
-* [ ] Publish future updates and project information.
+- [ ] Continue application development.
+- [ ] Improve existing features and functionality.
+- [ ] Develop the PC version.
+- [ ] Develop the Android version.
+- [ ] Publish future updates and project information.
+
+---
+
+## 🌐 Official Web
+
+<p align="center">
+  <a href="https://amv2920.blogspot.com/p/ifl.html">
+    <strong>Visit the AMV-292004 Official Web</strong>
+  </a>
+</p>
 
 ---
 
